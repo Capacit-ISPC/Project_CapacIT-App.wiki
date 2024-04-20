@@ -1,1 +1,0 @@
-Daylis for the project
