@@ -1,6 +1,6 @@
 Scrum es un marco ligero que ayuda a las personas, equipos y organizaciones a generar valor a través de soluciones adaptables para problemas complejos.
 
-## 1- Scrum Master
+## 1- Scrum Master (Nicolas Ramos)
 
 El Scrum Master ayudanda a todos a comprender la teoría y la práctica de Scrum, tanto dentro del Equipo como en toda la organización, es responsable de la efectividad del Scrum Team. Lo logra al permitir que el equipo Scrum mejore sus prácticas, dentro del marco de Scrum, son verdaderos líderes que sirven al equipo Scrum y a toda la organización.
 
@@ -48,7 +48,13 @@ El Propietario del Producto es una persona, no un comité. El Propietario del Pr
 
 Aquellos que deseen cambiar el trabajo pendiente del producto pueden hacerlo tratando de negociar con criterio con el Product Owner.
 
-## Developer team (Equipo Scrum)
+## Developer team (Equipo Scrum) 
+
+### 1. Edit del Valle Moyano.            5. Belen Cacciamani
+### 2. Gabriela Aguilera Elizabeth       6. Daniela Andrea Barrios
+### 3. Nelson Federico Vilte             7. Antonio Facundo Emanuel Villalba
+### 4. Eduardo Nicolas Zurbriggen        8. Osvaldo Ever Diaz
+
 
 Los equipos de Scrum (Developer Team) son multifuncionales y autogestionados, lo que significa que tienen todas las habilidades necesarias para crear valor en cada Sprint y toman decisiones internas sobre quién hace, qué, cuándo y cómo.
 El tamaño del equipo Scrum es lo suficientemente pequeño como para permanecer ágil, pero lo suficientemente grande como para completar un trabajo significativo dentro de un Sprint, generalmente 10 personas o menos.
