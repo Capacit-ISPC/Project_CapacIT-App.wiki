@@ -1,2 +1,0 @@
-Dailys for the project
-
