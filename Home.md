@@ -3,7 +3,7 @@ Welcome to the Project_CapacitApp wiki!
 # CapacIT -  App Movile 
 (Proyecto Final 2024 - ISPC)
 
-La App Movile CapacIT es 
+El desarrollo de la aplicación móvil de CapacIT, se enfocará en brindar una experiencia intuitiva y accesible para usuarios de Android interesados en la formación en línea. La aplicación ofrecerá una amplia gama de cursos, desde niveles básicos hasta avanzados, en áreas como programación, tecnología de la información y disciplinas relacionadas. Los usuarios podrán acceder a contenido adaptado a sus necesidades profesionales o personales, permitiéndoles aprender en cualquier momento y lugar desde sus dispositivos móviles. La interfaz será diseñada para facilitar la navegación y la selección de cursos, asegurando una experiencia de usuario satisfactoria y fomentando el aprendizaje continuo.
 
 
 
