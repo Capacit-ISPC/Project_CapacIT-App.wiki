@@ -32,4 +32,6 @@
   - Se acuerda comenzar a completar Documento IEEE830 y cargar Issues y milestones en ambos projects.
 
 
-# MEET Sábado 27/04/2024 , 15 hs  (A realizarse )
+# MEET Sábado 2
+![Captura desde 2024-04-13 15-18-35](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/81134ddf-e17a-4a4a-8ed6-d16a0cb85353)
+7/04/2024 , 15 hs  (A realizarse )
