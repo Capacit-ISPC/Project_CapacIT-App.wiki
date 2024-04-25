@@ -7,9 +7,9 @@ El desarrollo de la aplicación móvil de CapacIT, se enfocará en brindar una e
 
 
 
-## Construido con 🛠️
+* Construido con 🛠️
 
-## [Diseño en Figma](https://www.figma.com/file/yzoff40O4O2ZKgYflUPnZe/CapacIT-Dise%C3%B1o?type=design&node-id=0%3A1&mode=design&t=XGM46rWBitHLxxKO-1)
+* [Diseño en Figma](https://www.figma.com/file/yzoff40O4O2ZKgYflUPnZe/CapacIT-Dise%C3%B1o?type=design&node-id=0%3A1&mode=design&t=XGM46rWBitHLxxKO-1)
 
 
 
