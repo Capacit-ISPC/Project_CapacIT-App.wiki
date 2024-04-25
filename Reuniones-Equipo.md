@@ -1,3 +1,6 @@
+
+![Captura desde 2024-04-20 15-16-49](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/90f672a1-db2e-4690-8b01-5fa2a24f4d2c)
+![Captura desde 2024-04-13 15-18-35](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/087f219f-b52c-46d0-851b-a643a8ac584c)
 # MEET Sábado 13/04/2024 , 15 hs
 
   -  Nos reunimos a través de Meet. 
