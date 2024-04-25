@@ -50,10 +50,10 @@ Aquellos que deseen cambiar el trabajo pendiente del producto pueden hacerlo tra
 
 ## Developer team (Equipo Scrum) 
 
-### 1. Edit del Valle Moyano.            5. Belen Cacciamani
-### 2. Gabriela Aguilera Elizabeth       6. Daniela Andrea Barrios
-### 3. Nelson Federico Vilte             7. Antonio Facundo Emanuel Villalba
-### 4. Eduardo Nicolas Zurbriggen        8. Osvaldo Ever Diaz
+1. Edit del Valle Moyano.            5. Belen Cacciamani
+2. Gabriela Aguilera Elizabeth       6. Daniela Andrea Barrios
+3. Nelson Federico Vilte             7. Antonio Facundo Emanuel Villalba
+4. Eduardo Nicolas Zurbriggen        8. Osvaldo Ever Diaz
 
 
 Los equipos de Scrum (Developer Team) son multifuncionales y autogestionados, lo que significa que tienen todas las habilidades necesarias para crear valor en cada Sprint y toman decisiones internas sobre quién hace, qué, cuándo y cómo.
