@@ -1,3 +1,9 @@
-Enlace al documento:
+Especificación de requisitos de software
 
-(https://docs.google.com/document/d/1G3ehcwJSfM0apQLjaAhwGb7RxGl3DRGt/edit?usp=sharing&ouid=103850394186257193764&rtpof=true&sd=true)
+Proyecto: 
+     “CapacIT” 
+      Aplicación Web y App Movil de cursos IT
+
+# Link
+Documento IEEE830 - CapacIT Web 2024
+https://docs.google.com/document/d/1G3ehcwJSfM0apQLjaAhwGb7RxGl3DRGt/edit?usp=sharing&ouid=116070453315337662375&rtpof=true&sd=true
