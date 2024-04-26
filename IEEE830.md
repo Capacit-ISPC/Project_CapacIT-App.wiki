@@ -1,1 +1,3 @@
-Enlace al documento: [[IEEE830 - CapacIT App 2024](https://docs.google.com/document/d/1e0zM1yF02QUeH7akZ6qVxyfHWLgBOY3wE-Z4JhKcTiQ/edit)](https://docs.google.com/document/d/1G3ehcwJSfM0apQLjaAhwGb7RxGl3DRGt/edit?usp=sharing&ouid=103850394186257193764&rtpof=true&sd=true)
+Enlace al documento:
+
+(https://docs.google.com/document/d/1G3ehcwJSfM0apQLjaAhwGb7RxGl3DRGt/edit?usp=sharing&ouid=103850394186257193764&rtpof=true&sd=true)
