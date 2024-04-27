@@ -37,4 +37,20 @@
 
 # MEET Sábado 2
 ![Captura desde 2024-04-13 15-18-35](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/81134ddf-e17a-4a4a-8ed6-d16a0cb85353)
-7/04/2024 , 15 hs  (A realizarse )
+
+
+
+
+
+# MEET Sábado 27/04/2024 , 15 hs
+
+  - Se revisa la Rubrica de Sprint 0
+
+  - Se acuerda hacer revisión de IEEE830, para proceder luego a la entrega de cierre de Sprint
+
+  - Se define la modificación de mapa de Sitio de Aplicación Web
+
+  - Se acuerda comenzar a definir Tareas #TK.
+
+  - 
+
