@@ -1,6 +1,3 @@
-
-![Captura desde 2024-04-20 15-16-49](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/90f672a1-db2e-4690-8b01-5fa2a24f4d2c)
-![Captura desde 2024-04-13 15-18-35](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/087f219f-b52c-46d0-851b-a643a8ac584c)
 # MEET Sábado 13/04/2024 , 15 hs
 
   -  Nos reunimos a través de Meet. 
@@ -15,7 +12,7 @@
 
   - Se define crear una Organización en Github https://github.com/Capacit-ISPC, y en ella 2 repositorios: [Project_CapacIT-Web](https://github.com/Capacit-ISPC/Project_CapacIT-Web) y [Project_CapacIT-App](https://github.com/Capacit-ISPC/Project_CapacIT-App).
 
- 
+![Captura desde 2024-04-20 15-16-49](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/90f672a1-db2e-4690-8b01-5fa2a24f4d2c) 
 
 # MEET Sábado 20/04/2024 , 15 hs
 
@@ -34,13 +31,11 @@
 
   - Se acuerda comenzar a completar Documento IEEE830 y cargar Issues y milestones en ambos projects.
 
+![Captura desde 2024-04-13 15-18-35](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/087f219f-b52c-46d0-851b-a643a8ac584c)
 
 # MEET Sábado 2
+
 ![Captura desde 2024-04-13 15-18-35](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/81134ddf-e17a-4a4a-8ed6-d16a0cb85353)
-
-
-
-
 
 # MEET Sábado 27/04/2024 , 15 hs
 
@@ -52,5 +47,5 @@
 
   - Se acuerda comenzar a definir Tareas #TK.
 
-  - 
+ ![Captura desde 2024-04-27 15-42-37](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/041eb0f8-acbf-4956-bb35-7b98373bce74)
 
