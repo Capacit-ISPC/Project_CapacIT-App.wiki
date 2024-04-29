@@ -44,6 +44,9 @@
 
   - Se acuerda comenzar a definir Tareas #TK.
 
+  - Se mantiene comunicación diaria y constante a través de gruop de WhatsApp
+
+
  ![Captura desde 2024-04-27 15-42-37](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/041eb0f8-acbf-4956-bb35-7b98373bce74)
 
 
@@ -57,5 +60,6 @@
   - partiendo de la maquetación en Figma, se definen Activity a crear. Se reaprten entre miembros del equipo.
 
   - Se acuerda volver a reunirnos para coordinar realizacion de próximas tareas, en Web, día Miércoles 01/05.-
+
 
 
