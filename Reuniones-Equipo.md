@@ -46,3 +46,16 @@
 
  ![Captura desde 2024-04-27 15-42-37](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/041eb0f8-acbf-4956-bb35-7b98373bce74)
 
+
+
+# WhatsApp Lunes 29/04/2024,por la  mañana. 
+
+  - Se da Inicio al Sprint 0
+
+  - Se acuerda dar icomenzar con el desarrollo de la nueva App, guiándonos de los requerimientos dados en Año 2023 en módulo de Aplicaciones Móviles
+
+  - partiendo de la maquetación en Figma, se definen Activity a crear. Se reaprten entre miembros del equipo.
+
+  - Se acuerda volver a reunirnos para coordinar realizacion de próximas tareas, en Web, día Miércoles 01/05.-
+
+
