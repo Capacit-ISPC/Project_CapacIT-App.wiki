@@ -8,6 +8,7 @@ Se plantea la siguiente estructura de tabla en código Marckdown para realizar e
 
 | ID | Objetivo | Prioridad | Trazabilidad | Precondiciones | Entradas | Resultados Esperados | Resultados Reales |
 |----|----------|-----------|--------------|----------------|----------|-----------------------|-------------------|
-| CP1  | Validar Login  | 1     | 1.Completar campos  Usuario: xxx <br>Contraseña: xxx <br>2.Presionar botón Log In | Estar registrado en la app     | Nombre y Apellido: xxx <br>E-mail:  xxx  <br>Usuario: xxx  <br>Contraseña: xxx         |  Se debería ver el Home así como el menú para operar correctamente la app. | ResultadoReal1     | 
-| CP2  | Ingresar a la app con datos inválidos | 2      | 1.Completar campos Username y Password con datos inválidos o no registrados previamente.<br>2.Presionar botón Log In | No estar registrado en la app     | Username y Password inválido | Visualizar un mensaje que alerte al ingresar datos inválidos   | ResultadoReal3   |
-| CP3  | 
+| CP1  | Validar Login  | 1     | 1.Completar campos  Email: xxx@xx.xxx <br>Contraseña: xxx <br>2.Presionar botón Iniciar Sesión | Estar registrado en la app     | E-mail:  xxx  <br>Contraseña: xxx         |  Se debería ver el Home así como el menú para operar correctamente la app. | ResultadoReal1     | 
+| CP2  | Ingresar a la app con datos inválidos | 2      | 1.Completar campos Email y Contraseña con datos inválidos o no registrados previamente.<br>2.Presionar botón Iniciar Sesión | No estar registrado en la app     | Email y Contraseña inválidos | Visualizar un mensaje que alerte al ingresar datos inválidos   | ResultadoReal3   |
+| CP3  | Validar Login  | 1     | 1.Sólo completar campo Email: xxx@xx.xxx 2.Presionar botón Iniciar Sesión | Estar registrado en la app     | E-mail:  xxx  <|  Se debería ver un mensaje que indique que el campo Comtraseña es requerido y debe ser completado. | ResultadoReal1     | 
+| CP4  | 
