@@ -49,7 +49,8 @@
 
  ![Captura desde 2024-04-27 15-42-37](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/105944091/041eb0f8-acbf-4956-bb35-7b98373bce74)
 
-
+# Retrospective
+![image](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/97981090/33242598-cfca-4639-9742-d2d506cf9f52)
 
 # WhatsApp Lunes 29/04/2024,por la  mañana. 
 
