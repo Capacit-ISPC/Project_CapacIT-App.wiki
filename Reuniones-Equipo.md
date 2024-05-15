@@ -1,4 +1,4 @@
-# MEET Sábado 13/04/2024 , 15 hs
+# MEET Sábado 13/04/2024 , 15 hs (Review)
 
   -  Nos reunimos a través de Meet. 
      Se reorganiza el equipo de trabajo, uniéndose 3 nuevos miembros, quedando ahora conformado por 9 miembros. 
