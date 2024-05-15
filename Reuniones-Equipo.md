@@ -56,11 +56,11 @@
 
   - Se da Inicio al Sprint 0
 
-  - Se acuerda dar icomenzar con el desarrollo de la nueva App, guiándonos de los requerimientos dados en Año 2023 en módulo de Aplicaciones Móviles
+  - Se acuerda comenzar con el desarrollo de la nueva App, guiándonos de los requerimientos dados en Año 2023 en módulo de Aplicaciones Móviles
 
-  - partiendo de la maquetación en Figma, se definen Activity a crear. Se reaprten entre miembros del equipo.
+  - partiendo de la maquetación en Figma, se definen Activity a crear. Se reparten entre miembros del equipo.
 
-  - Se acuerda volver a reunirnos para coordinar realizacion de próximas tareas, en Web, día Miércoles 01/05.-
+  - Se acuerda volver a reunirnos para coordinar realización de próximas tareas, en Web, día Miércoles 01/05.-
 
 
 # MEET Sábado 04/05/2024 , 15 hs
