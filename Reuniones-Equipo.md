@@ -1,4 +1,4 @@
-# MEET Sábado 13/04/2024 , 15 hs (Review)
+# MEET Sábado 13/04/2024 , 15 hs Review
 
   -  Nos reunimos a través de Meet. 
      Se reorganiza el equipo de trabajo, uniéndose 3 nuevos miembros, quedando ahora conformado por 9 miembros. 
@@ -52,7 +52,7 @@
 # Retrospective
 ![image](https://github.com/Capacit-ISPC/Project_CapacIT-App/assets/97981090/d8da02f9-8ba5-45c0-9ece-9b6b0605ed5b)
 
-# WhatsApp Lunes 29/04/2024,por la  mañana. 
+# WhatsApp Lunes 29/04/2024,por la  mañana, Planning. 
 
   - Se da Inicio al Sprint 0
 
