@@ -96,7 +96,7 @@
 - El responsable de equipo sube al espacio habilitado para la prenetrega el trabajo de Emprendedurismo, en formato PPT, Puntos 1 a 6.-
 
 
-# REVIEW - Meet Jueve 16/05/2024 , 18:30 hs
+# REVIEW - Meet Jueves 16/05/2024 , 18:30 hs
 
 - Se hace Review con profesora: Viviana Guillen de ISPC, participando todos los miembros del equipo.
 
