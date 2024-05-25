@@ -118,7 +118,15 @@
 
 # Sprint Planning  - MEET Martes 21/05/2024 , 19 hs
 
-- Se hará planificación de Sprint 2, y asignaciones de las tareas entre los miembros de equipos, manteneinedo una subdivisión en grupo más pequeño para trabajar en proyecto Web y App.-
+- Se hizo revisión de avances de proyecto y se listó principalemnte lo puntos a completar para la mejoras en aplicación web. 
+- Se comenzó la planificación de Sprint 2, y asignaciones de las tareas entre los miembros de equipos.
+
+
+# MEET Martes 25/05/2024 , 15 hs
+
+- Se hizo revisión de los cambios realizados en la semana en aplicación Web
+
+- Se 
 
 
 
