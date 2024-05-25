@@ -124,7 +124,7 @@
 
 
 
-# MEET Martes 25/05/2024 , 15 hs
+# MEET Sábado 25/05/2024 , 15 hs
 
 - Se hizo revisión de los cambios realizados en la semana en aplicación Web
 
@@ -132,7 +132,13 @@
 
 - Se hizo la lectura de los comentarios/sugerencias mínimas dejadas por la profesora de TyD para entrega del trabajo final el día Lunes 27/05/2024.
 
-- 
+- Se decide trabajar la funcionalidad de la App separada de WEB, al no ser obligatorio su conexión. Para así poder dar funcionalidades a la Aplicaci{on Móvil
+
+- Se acuerda hacer división de Tareas para funcionalidades y demás requerimientos de la Aplicación Movil
+
+- Se mantiene comunicación constante a través de WhastApp para ir vienedo en la semana los avances logrados y las dificultades que surjan y ayudarnos a solucionar.
+
+- Se hará Jueves o Viernes una revisión de estado de ambas aplicaciones.Y definir los últimos detalles que deban lograrse implementar, para dar cierre al Sprint el día Domingo 02/06/2024
 
 
 
