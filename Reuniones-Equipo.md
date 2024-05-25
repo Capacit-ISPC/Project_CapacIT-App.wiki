@@ -120,13 +120,19 @@
 
 - Se hizo revisión de avances de proyecto y se listó principalemnte lo puntos a completar para la mejoras en aplicación web. 
 - Se comenzó la planificación de Sprint 2, y asignaciones de las tareas entre los miembros de equipos.
+- En la semana se avanza con modificaciones en Front de aplicacion Web.
+
 
 
 # MEET Martes 25/05/2024 , 15 hs
 
 - Se hizo revisión de los cambios realizados en la semana en aplicación Web
 
-- Se 
+- Se hizo online los pasos para levantar aplicación, revisando que esté funcionando luego de los cambios aplicados en la semana
+
+- Se hizo la lectura de los comentarios/sugerencias mínimas dejadas por la profesora de TyD para entrega del trabajo final el día Lunes 27/05/2024.
+
+- 
 
 
 
