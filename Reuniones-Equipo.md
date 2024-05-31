@@ -141,6 +141,10 @@
 - Se hará Jueves o Viernes una revisión de estado de ambas aplicaciones.Y definir los últimos detalles que deban lograrse implementar, para dar cierre al Sprint el día Domingo 02/06/2024
 
 
+# MEET Semana del 27/05 al 31/05 , 15 hs
+
+ - Realizamos varias reuniones para ir revisando avances y lo pendiente de cada proyecto, días martes, Jueves y viernes
+
 
 
 
