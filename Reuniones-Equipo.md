@@ -151,7 +151,8 @@ https://miro.com/app/board/uXjVKGk9YGc=/
  - Realizamos varias reuniones para ir revisando avances y lo pendiente de cada proyecto, días martes, Jueves y viernes
 
 # REVIEW 07/06/2024
- https://www.canva.com/design/DAGHeg5ErRY/jXmCb0rBgoFRLFx_FhgjvA/view?utm_content=DAGHeg5ErRY&utm_campaign=designshare&utm_medium=link&utm_source=editor
+
+Presentación Aplicación Móvil, Capacit App:  https://www.canva.com/design/DAGHeg5ErRY/jXmCb0rBgoFRLFx_FhgjvA/view?utm_content=DAGHeg5ErRY&utm_campaign=designshare&utm_medium=link&utm_source=editor
 
 
 
