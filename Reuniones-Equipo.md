@@ -150,6 +150,10 @@ https://miro.com/app/board/uXjVKGk9YGc=/
 
  - Realizamos varias reuniones para ir revisando avances y lo pendiente de cada proyecto, días martes, Jueves y viernes
 
+# REVIEW 07/06/2024
+ 
+
+
 
 
 
