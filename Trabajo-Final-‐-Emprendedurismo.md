@@ -1,10 +1,13 @@
 # Emprendedurismo - Proyecto ABP CANVAS Y LEAN STARTUP
 
-https://onedrive.live.com/edit?id=6F5B4F097AFD8893!176263&resid=6F5B4F097AFD8893!176263&ithint=file%2cpptx&authkey=!ACeoua9a4xebGj8&wdo=2&cid=6f5b4f097afd8893
- 
+https://1drv.ms/p/s!ApOI_XoJT1tviuEHOqRl-7WEH6H5bQ?e=hvGYRm
+
+
 # Elevator Pitch:
 
 https://www.youtube.com/watch?v=rgUzJFjoiek
+
+
 
 # ¡Visita nuestro canal! 
 
