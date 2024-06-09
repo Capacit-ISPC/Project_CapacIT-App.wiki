@@ -1,6 +1,6 @@
 # Emprendedurismo - Proyecto ABP CANVAS Y LEAN STARTUP
 
-https://1drv.ms/p/s!ApOI_XoJT1tviuEHOqRl-7WEH6H5bQ?e=hvGYRm
+https://1drv.ms/p/s!ApOI_XoJT1tviuEHOqRl-7WEH6H5bQ
 
 
 # Elevator Pitch:
